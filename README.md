@@ -1,4 +1,4 @@
-# Banking-loan-credit-risk-analysis-
+# Banking-loan-credit-risk-analytics-
 Credit risk analysis estimates whether a borrower will repay a loan as agreed. A bank uses it to decide whether to lend, how much to lend, and what terms or safeguards to require.
 Information commonly reviewed
 - Identity and application: verified identity, requested amount, loan purpose, and repayment term
